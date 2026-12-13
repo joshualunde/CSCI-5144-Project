@@ -1,0 +1,6 @@
+unix_ts,run_time_s,phase,target_users
+1796793421.857,0.0,baseline,10
+1796793661.944,240.1,pre_event,10
+1796793722.343,300.5,spike,17
+1796793812.548,390.7,decay,41
+1796793988.633,566.8,recovery,11
